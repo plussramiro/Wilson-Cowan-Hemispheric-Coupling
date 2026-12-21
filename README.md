@@ -42,7 +42,7 @@ All simulations are based on the dataset from Vohryzek et al. [(Zenodo, 2020)](h
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/ramirop2021/Wilson-Cowan-Hemispheric-Coupling.git
+git clone https://github.com/plussramiro/Wilson-Cowan-Hemispheric-Coupling.git
 cd Wilson-Cowan-Hemispheric-Coupling
 ```
 
@@ -119,7 +119,7 @@ Email: rpluss@itba.edu.ar
 
 LinkedIn: [https://www.linkedin.com/in/ramiropluss/](https://www.linkedin.com/in/ramiropluss/)
 
-GitHub: [https://github.com/ramirop2021](https://github.com/ramirop2021)  
+GitHub: [https://github.com/plussramiro](https://github.com/plussramiro)  
 
 ---
 
@@ -129,7 +129,23 @@ If you use this code or the data provided in this work, please cite the associat
 
 Ramiro Plüss, Hernán Villota, Patricio Orio.  
 "Hemispheric-Specific Coupling Improves Modeling of Functional Connectivity Using Wilson–Cowan Dynamics."  
-*arXiv preprint* [arXiv:2506.22951](https://arxiv.org/abs/2506.22951)
+In: *Computational Neuroscience* (LAWCN 2025), Communications in Computer and Information Science, vol. 2734, pp. 109–121. Springer, Cham, 2026. DOI: [10.1007/978-3-032-14664-9_10](https://doi.org/10.1007/978-3-032-14664-9_10)
+
+Preprint: [arXiv:2506.22951](https://arxiv.org/abs/2506.22951)
+
+```bibtex
+@inproceedings{pluss2026hemispheric,
+  title     = {Hemispheric-Specific Coupling Improves Modeling of Functional Connectivity Using {Wilson--Cowan} Dynamics},
+  author    = {Pl{\"u}ss, Ramiro and Villota, Hern{\'a}n and Orio, Patricio},
+  booktitle = {Computational Neuroscience (LAWCN 2025)},
+  series    = {Communications in Computer and Information Science},
+  volume    = {2734},
+  pages     = {109--121},
+  publisher = {Springer, Cham},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-14664-9_10}
+}
+```
 
 ---
 
